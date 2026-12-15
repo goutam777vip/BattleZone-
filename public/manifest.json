@@ -1,0 +1,22 @@
+{
+  "name": "Battlezone — Free Fire Daily Tournaments",
+  "short_name": "Battlezone",
+  "description": "Join daily Free Fire cash tournaments on Battlezone for Android with UPI & Paytm wallet payouts, Leaderboard, and Spin & Wheel rewards.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090B10",
+  "theme_color": "#090B10",
+  "icons": [
+    {
+      "src": "/assets/aistudio/Neon_Battlezone_Tournament_Emblem_53d6f94e.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/aistudio/Neon_Battlezone_Tournament_Emblem_53d6f94e.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Battlezone",
+  "description": "Free Fire esports tournament platform for Android with daily cash matches, custom room ID/password distribution, UPI & Paytm wallet integration, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
